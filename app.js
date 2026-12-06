@@ -2,14 +2,14 @@ const $ = (s) => document.querySelector(s);
 const state = { tools: [], category: "All", query: "" };
 
 async function load() {
-  // Server embeds the data in the page; fall back to the API if it didn't.
-  const { site, tools } =
-    window.__DATA__ ??
-    Object.fromEntries(
-      await Promise.all(
-        ["site", "tools"].map(async (k) => [k, await fetch(`/api/${k}`).then((r) => r.json())])
-      )
-    );
+  // data/*.json is written by the cloud MCP server (see backend/).
+  // The minute-level cache buster makes new tools show up right after a deploy.
+  const v = Math.floor(Date.now() / 60000);
+  const get = (name) => fetch(`data/${name}.json?v=${v}`).then((r) => r.json());
+  const [site, tools] = await Promise.all([get("site"), get("tools")]);
+  tools.sort(
+    (a, b) => (b.featured === true) - (a.featured === true) || b.addedAt.localeCompare(a.addedAt)
+  );
   renderProfile(site);
   state.tools = tools;
 
