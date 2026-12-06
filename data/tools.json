@@ -17,5 +17,25 @@
     "reelCode": "AZ01",
     "featured": false,
     "addedAt": "2026-12-06T09:15:00.039Z"
+  },
+  {
+    "id": "cc557798-ae2e-4e7c-81c8-d0ec614bf463",
+    "slug": "markitdown",
+    "name": "MarkItDown",
+    "description": "Microsoft's free tool that converts PDFs, Word, Excel and PowerPoint files into clean Markdown, so AI tools like ChatGPT and Claude can actually read your documents.",
+    "url": "https://github.com/microsoft/markitdown",
+    "category": "AI Productivity",
+    "pricing": "Open Source",
+    "tags": [
+      "microsoft",
+      "github",
+      "pdf",
+      "markdown",
+      "documents"
+    ],
+    "reelUrl": null,
+    "reelCode": "AZ02",
+    "featured": false,
+    "addedAt": "2026-12-06T09:15:01.859Z"
   }
 ]
