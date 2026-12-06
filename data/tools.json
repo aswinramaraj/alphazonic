@@ -37,5 +37,25 @@
     "reelCode": "AZ02",
     "featured": false,
     "addedAt": "2026-12-06T09:15:01.859Z"
+  },
+  {
+    "id": "ab987ecb-8497-4719-b390-55a61c3abd54",
+    "slug": "video-shotcraft",
+    "name": "Video Shotcraft",
+    "description": "Turns Claude Code or Codex into a motion-design studio. Give it your product website and get a cinematic promo video with camera moves, transitions and beat-synced cuts, built in code with Remotion.",
+    "url": "https://github.com/Vincentwei1021/video-shotcraft",
+    "category": "AI Video",
+    "pricing": "Open Source",
+    "tags": [
+      "claude code",
+      "github",
+      "remotion",
+      "product video",
+      "saas"
+    ],
+    "reelUrl": null,
+    "reelCode": "AZ03",
+    "featured": true,
+    "addedAt": "2026-12-06T09:15:03.937Z"
   }
 ]
