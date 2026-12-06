@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "id": "807f6233-16e0-4ce7-839b-3dc19ef74ca7",
+    "slug": "lemo-opuscar",
+    "name": "Lemo-Opuscar",
+    "description": "99 film styles for your AI coding agent. Pick a style like oil painting, watercolor or ukiyo-e, bring your story, and Claude makes the short film entirely in code.",
+    "url": "https://github.com/lemomo-ai/lemo-opuscar",
+    "category": "AI Video",
+    "pricing": "Open Source",
+    "tags": [
+      "claude code",
+      "github",
+      "ai film",
+      "animation"
+    ],
+    "reelUrl": null,
+    "reelCode": "AZ01",
+    "featured": false,
+    "addedAt": "2026-12-06T09:15:00.039Z"
+  }
+]
